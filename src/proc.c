@@ -230,6 +230,9 @@ void proc_kill_all() {
     }
     spinlock_unlock(&proc_list_lock);
 
-    // kill the current process
-    proc_kill(curproc, 0);
+    // Kill the current process only if it is not idleproc
+    // or a direct child of idleproc.
+    if (curproc != &idleproc && curproc->p_pproc != &idleproc) {
+        proc_kill(curproc, 0);
+    }
 }
