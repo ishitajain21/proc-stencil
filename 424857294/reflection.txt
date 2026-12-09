@@ -1,0 +1,3 @@
+1) We spent 7 hours on the assignemnt.
+2) It is surprisingly doable to create a shell. I thought it would be much harder because of error handling purposes but it was relatively simple. We also learned/relearned C. We learned execve which is a system calls which executes other programs. It was cool to see that what we learned in CS105 - a fork - was literally what is used to create processes in the shell. 
+3) I'm not exactly fully certain on why what we did in exec was enough (maybe because the job of execve is abstracted away). 

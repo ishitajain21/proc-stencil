@@ -1,0 +1,14 @@
+---
+:id: 424857294
+:submitters:
+- :name: Ishita Jain
+  :email: ijain@g.hmc.edu
+- :name: Sudharsan Gopalakrishnan
+  :email: sgopalakrishnan@hmc.edu
+:created_at: !ruby/object:ActiveSupport::TimeWithZone
+  utc: 2026-09-10 05:22:49.414022000 Z
+  zone: !ruby/object:ActiveSupport::TimeZone
+    name: America/Los_Angeles
+  time: 2026-09-09 22:22:49.414022000 Z
+:status: processed
+:score: 31.0
